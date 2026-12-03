@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-analog-joystick",
+      "id": "joy",
+      "top": 20,
+      "left": 350,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    ["joy:GND", "uno:GND.2", "black", []],
+    ["joy:VCC", "uno:5V", "red", []],
+    ["joy:HORZ", "uno:A0", "green", []],
+    ["joy:VERT", "uno:A1", "blue", []],
+    ["joy:SEL", "uno:2", "yellow", []]
+  ],
+  "dependencies": {}
+}
