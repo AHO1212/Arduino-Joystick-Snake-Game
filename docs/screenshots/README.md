@@ -1,6 +1,6 @@
 # Project screenshots
 
-Upload the actual screenshots in this directory (not ZIP archives). The HTML report in `docs/index.html` automatically displays them when they are present.
+This directory contains the original project evidence displayed in the GitHub Pages report.
 
 | File name | Evidence |
 | --- | --- |
@@ -11,5 +11,6 @@ Upload the actual screenshots in this directory (not ZIP archives). The HTML rep
 | `05-wokwi-left.webp` | LEFT output |
 | `06-wokwi-up.webp` | UP output |
 | `07-java-gui.png` | Windows Java Swing Snake GUI running with score display |
+| `08-hardware-demo.jpeg` | Physical laboratory setup with connected Java Swing game |
 
-The photos of real hardware are not available. Wokwi screenshots should not be presented as photographs of physical tests.
+Wokwi screenshots document simulation tests; the laboratory photograph documents the physical setup.
