@@ -21,6 +21,7 @@ A desktop Snake game controlled by joystick input from an Arduino Uno. The Ardui
 | [wokwi/sketch.ino](wokwi/sketch.ino) | Original Wokwi simulation sketch |
 | [wokwi/diagram.json](wokwi/diagram.json) | Wokwi circuit configuration |
 | [docs/index.html](docs/index.html) | GitHub Pages course paper report |
+| [docs/screenshots/](docs/screenshots/) | GUI, Wokwi tests and physical laboratory photograph |
 | [docs/images/wiring-diagram.svg](docs/images/wiring-diagram.svg) | Annotated connection diagram |
 
 The Wokwi simulation sketch has different button and directional mappings from the physical Arduino sketch. Both are preserved separately **without changing the original files**.
@@ -67,3 +68,9 @@ The supplied physical Arduino sketch uses analog thresholds of 300 and 700. **It
 **[Read the complete GitHub Pages report](https://aho1212.github.io/Arduino-Joystick-Snake-Game/)**.
 
 The report covers the overview, components, wiring, Java GUI, serial protocol, implementation, results and reflection.
+
+## Demonstration
+
+![Physical laboratory demonstration](docs/screenshots/08-hardware-demo.jpeg)
+
+[Java GUI screenshot](docs/screenshots/07-java-gui.png) · [Simulation evidence](docs/screenshots/)
